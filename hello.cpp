@@ -2,6 +2,6 @@
 using namespace std;
 
 int main () {
-    cout << "Hello World!" << endl;
+    cout << "This is Applied Software Design!" << endl;
     return 0;
 }
